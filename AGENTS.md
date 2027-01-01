@@ -612,6 +612,8 @@ Project-specific docs to keep aligned:
 
 ## Commit and Branch Expectations
 
+**Standing approval (Matthew, 2027-01-01):** Agents may push branches, open pull requests, and merge them into main once checks pass, without asking.
+
 When the user asks for commits:
 
 - Keep commits scoped and reviewable.
